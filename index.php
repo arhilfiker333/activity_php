@@ -21,9 +21,11 @@
     <p>
         <?php
             function showValue() {
+                //the 3 variables
                 echo "String: a value to represent text in PHP, it is used to store and alter information.<br/>";
                 echo "Integer: a whole number that can be both positive and negative.<br/>";
                 echo "Boolean: a a truth value that can be either true or false meaning positive and negative.<br/>";
+                //echo for comparing java and php.
                 echo "The difference between php and java is that php is server side and more for background things like authentication, while java is client-side and or frontend like dynamic.<br/>";
                 return;
             }
@@ -47,8 +49,9 @@
 
             runFunctions();
         ?>
-
+        
         <?php
+        //function that has at least 2 variables being string and integer.
             class Student{
                 private $name;
                 private $gpa;
@@ -73,7 +76,7 @@
                     echo $this->name." has a GPA of ".$this->gpa;
                 }
             }
-
+            //displaying results.
             $aStudent = new Student("Aiden Hilfiker",4.0);
             $aStudent->printMe();
         ?>
