@@ -19,16 +19,7 @@
         11/09/25
        </p>
        <p>
-        <?php
-        function showValue() {
-          echo "Test Text<br/>"
-          return;
-        }
-        runfunction();
-        ?>
       </p>
     </main>
-    <footer>
-    </footer>
 </body>
 </html>
