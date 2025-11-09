@@ -1,4 +1,4 @@
-<!--Aiden Hilfiker - 11/09/25*/-->
+<!-- Aiden Hilfiker - 11/09/25 -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -18,33 +18,33 @@
        <p>
         11/09/25
        </p>
-       <p>
-    <?php
-        function showValue() {
-            echo "This is a value<br/>";
-            return;
-        }
+    <p>
+        <?php
+            function showValue() {
+                echo "This is a value<br/>";
+                return;
+            }
 
-        function showInputValue($inVal){
-            echo "input value: ".$inVal."<br/>";
-            return;
-        }
+            function showInputValue($inVal){
+                echo "input value: " . $inVal . "<br/>";
+                return;
+            }
 
-        function returnVariableAddition($inVal1, $inVal2)
-        {
-            return ($inVal1 + $inVal2);
-        }
+            function returnVariableAddition($inVal1, $inVal2)
+            {
+                return ($inVal1 + $inVal2);
+            }
 
-        function runFunctions()
-        {
-            showValue();
-            showInputValue("I like cheese")
-            echo returnVariableAddition(2,2);
-        }
+            function runFunctions()
+            {
+                showValue();
+                showInputValue("I like cheese");
+                echo returnVariableAddition(2,2);
+            }
 
-        runFunction();
-    ?>
-      </p>
+            runFunctions();
+        ?>
+    </p>
     </main>
 </body>
 </html>
