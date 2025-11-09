@@ -23,6 +23,7 @@
             function showValue() {
                 echo "String: a value to represent text in PHP, it is used to store and alter information.<br/>";
                 echo "Integer: a whole number that can be both positive and negative.<br/>";
+                echo "Boolean: a a truth value that can be either true or false meaning positive and negative.<br/>";
                 return;
             }
 
