@@ -46,6 +46,37 @@
 
             runFunctions();
         ?>
+
+        <?php
+            class Student{
+                private $name;
+                private $gpa;
+
+                function set_name($name) {
+                    $this->name = $name;
+                }
+                function get_name() {
+                    return $this->name;
+                }
+                function set_gpa($gpa) {
+                    $this->gpa = gpa;
+                }
+                function get_gpa() {
+                    return $this->gpa;
+                }
+                function __construct($name, $gpa) {
+                    $this->name = $name;
+                    $this->gpa = $gpa;
+                }
+                function printME() {
+                    echo $this->name." has a GPA of ".$this->gpa;
+                }
+            }
+
+            $aStudent = new Student("Aiden Hilfiker",4.0);
+            $aStudent->printMe();
+        ?>
+
     </p>
     </main>
 </body>
