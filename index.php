@@ -21,7 +21,7 @@
     <p>
         <?php
             function showValue() {
-                echo "This is a value<br/>";
+                echo "String: a value to represent text in PHP, it is used to store and alter information.<br/>";
                 return;
             }
 
