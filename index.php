@@ -18,11 +18,14 @@
        <p>
         11/09/25
        </p>
-      <p>
-        I chose the Twenty Twenty-Four Theme due to its sleek design and interactive features that I can tweek to fit my website
-      </p>
-      <p>
-        For the plug-in I chose the Health Check & Troubleshooting which tells me issues whether potential or current that can be improved to increase the health of my website like inactive plugins or themes, current version, or if I am not using something correctly.
+       <p>
+        <?php
+        function showValue() {
+          echo "Test Text<br/>"
+          return;
+        }
+        runfunction();
+        ?>
       </p>
     </main>
     <footer>
